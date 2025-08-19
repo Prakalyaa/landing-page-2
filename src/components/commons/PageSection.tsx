@@ -18,7 +18,7 @@ function PageSection({ variant }: PageSectionProps) {
           </div>
 
           <div className="w-full md:w-1/2 text-center md:text-left lg:px-4">
-            <h2 className="text-3xl lg:text-4xl mb-2 text-center font-serif tracking-[0.15em] py-10">{aboutData.title}</h2>
+            <h2 className="text-3xl lg:text-4xl mb-2.5 text-center font-serif tracking-[0.15em] py-10">{aboutData.title}</h2>
             <p className="tracking-[0.3em] text-black font-serif mb-6 text-center">
               {aboutData.subtitle}
             </p>
